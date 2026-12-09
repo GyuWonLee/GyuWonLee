@@ -2,10 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6FA8F5,50:3F7FE0,100:2457B8&height=200&section=header&text=GyuWon&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Web%20Developer&descSize=18&descAlignY=57" width="100%" alt="GyuWon, Web Developer" />
 
-### React·Vue와 Spring Boot로 웹 서비스를 만드는 개발자입니다 👋
+### 화면부터 서버까지 구현하는 웹 개발자입니다 👋
 
-API 연동과 비동기 상태 처리부터 서버의 검증과 장애 대응까지,<br>
-요청이 실패했을 때의 화면과 데이터까지 구현하고 확인합니다.
+React와 Spring Boot를 주로 쓰고, 요청이 실패했을 때의 화면과 데이터까지 확인합니다.
 
 <a href="https://gwlee.tistory.com/"><img src="https://img.shields.io/badge/Tech%20Blog-4F8FE8?style=for-the-badge&logo=tistory&logoColor=white" alt="Tech Blog" /></a>
 
@@ -84,15 +83,6 @@ API 연동과 비동기 상태 처리부터 서버의 검증과 장애 대응까
 
 - 병원 지도, 인증, 사례 게시판, 반려견 기록을 화면부터 서버까지 구현
 - 로그아웃한 JWT가 계속 통하던 문제를 토큰 차단 목록으로 해결
-
-### 🩷 [가림](https://github.com/GyuWonLee/garim-image-blur)
-사진 속 개인정보를 확대하고 기울여 정밀하게 가리는 브라우저 이미지 블러 도구<br>
-<sub>2026.08 · 개인 프로젝트 · Frontend</sub>
-
-`React` `TypeScript` `Canvas API`
-
-- 영역 선택, 8방향 크기 조절, 회전, 실행 취소까지 갖춘 편집기를 Canvas로 구현
-- 회전된 영역은 포인터 좌표를 역회전해 판정하고, 이미지는 서버 없이 브라우저에서만 처리
 
 ## 💼 Experience
 
