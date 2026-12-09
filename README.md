@@ -7,7 +7,6 @@
 API 연동과 비동기 상태 처리, 실패 상황의 UI까지 구현하고 검증합니다.<br>
 필요할 때는 Spring Boot로 서버 쪽 문제도 직접 찾아 고칩니다.
 
-<a href="https://www.gyuwon.net/portfolio/"><img src="https://img.shields.io/badge/Portfolio-2457B8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://gwlee.tistory.com/"><img src="https://img.shields.io/badge/Tech%20Blog-4F8FE8?style=for-the-badge&logo=tistory&logoColor=white" alt="Tech Blog" /></a>
 
 </div>
