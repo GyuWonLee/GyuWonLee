@@ -74,7 +74,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>📑 <a href="https://github.com/GyuWonLee/sai42">사이42</a></h3>
-공공 입찰 공고를 AI로 분석해 기업의 지원 가능성을 검토하는 서비스<br><sub><b>기업 연계</b></sub><br><br>
+공공 입찰 공고를 AI로 분석해 기업의 지원 가능성을 검토하는 서비스<br><sub><b>🤝 포티투마루 기업 연계</b></sub><br><br>
 <sub>📅 2026.10 – 2026.11 · 👥 6인 팀 · 🙋 Backend</sub><br>
 <code>Spring Boot</code> <code>Spring Batch</code> <code>Quartz</code> <code>MySQL</code>
 <ul><li><b>구현</b> 공고 수집·저장, AI 구조화 실행, 응답 검증과 장애 재시도 구현</li><li><b>해결</b> 공고 처리가 중간에 멈추던 원인을 찾아 수정 → 73건을 재수집해 정상 처리 확인</li></ul>
