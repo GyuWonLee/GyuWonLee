@@ -23,7 +23,7 @@ React와 Spring Boot를 주로 쓰고, 요청이 실패했을 때의 화면과 �
     <td align="center" width="420">
       <br><b>🥈 SSAFY 공통 프로젝트 우수상</b><br>
       <sub>2026 · 반 2등</sub><br><br>
-      <a href="https://github.com/GyuWonLee/mallang-classroom"><b>말랑교실</b></a><br>
+      <a href="https://github.com/MallangClass/mallang-classroom"><b>말랑교실</b></a><br>
       <sub>Backend</sub><br><br>
     </td>
   </tr>
@@ -50,7 +50,7 @@ React와 Spring Boot를 주로 쓰고, 요청이 실패했을 때의 화면과 �
 - 홈, 탐색, 플레이어, 취향 리포트 화면을 모바일과 PC로 구현
 - 재생 구간을 빠르게 바꾸면 멈추던 문제를 이전 요청을 무시하도록 바꿔 해결
 
-### 🏫 [말랑교실](https://github.com/GyuWonLee/mallang-classroom)
+### 🏫 [말랑교실](https://github.com/MallangClass/mallang-classroom)
 한 교실에서 두 학년을 가르치는 선생님을 위한 실시간 화상 수업 서비스<br>
 <sub>2026.07 - 2026.08 · 5인 팀 · Backend</sub>
 
