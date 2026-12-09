@@ -85,10 +85,6 @@ React와 Spring Boot를 주로 쓰고, 요청이 실패했을 때의 화면과 �
 
 <div align="center">
 
-<br>
-
-<img src="https://streak-stats.demolab.com/?user=GyuWonLee&hide_border=true&ring=4F8FE8&fire=F7A944&currStreakLabel=4F8FE8&currStreakNum=888888&sideNums=888888&sideLabels=888888&dates=888888&background=00000000" alt="GitHub Streak" />
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6FA8F5,50:3F7FE0,100:2457B8&height=110&section=footer" width="100%" alt="" />
 
 </div>
