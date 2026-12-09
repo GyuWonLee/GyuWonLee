@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="GYUWON, Web Developer" />
+<img src="./assets/header.svg" width="100%" alt="GYUWON, Web Developer" />
 
 <h3>안녕하세요! 화면부터 서버까지 구현하는 웹 개발자입니다 👋</h3>
 
