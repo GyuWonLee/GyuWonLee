@@ -4,7 +4,7 @@
 
 <h3>안녕하세요! 화면부터 서버까지 구현하는 웹 개발자입니다 👋</h3>
 
-<p><img src="https://readme-typing-svg.demolab.com?font=Noto%20Sans%20KR&weight=600&size=22&duration=3000&pause=1200&color=3F7FE0&center=true&vCenter=true&width=620&height=40&lines=%EC%9A%94%EC%B2%AD%EC%9D%B4%20%EC%8B%A4%ED%8C%A8%ED%96%88%EC%9D%84%20%EB%95%8C%EC%9D%98%20%ED%99%94%EB%A9%B4%EA%B3%BC%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EA%B9%8C%EC%A7%80%20%ED%99%95%EC%9D%B8%ED%95%A9%EB%8B%88%EB%8B%A4;React%20%C2%B7%20Vue%20%C2%B7%20Spring%20Boot" alt="화면부터 서버까지 구현하는 웹 개발자" /></p>
+<p><img src="https://readme-typing-svg.demolab.com?font=Jua&weight=400&size=22&duration=3000&pause=1200&color=3F7FE0&center=true&vCenter=true&width=620&height=40&lines=%EC%9A%94%EC%B2%AD%EC%9D%B4%20%EC%8B%A4%ED%8C%A8%ED%96%88%EC%9D%84%20%EB%95%8C%EC%9D%98%20%ED%99%94%EB%A9%B4%EA%B3%BC%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EA%B9%8C%EC%A7%80%20%ED%99%95%EC%9D%B8%ED%95%A9%EB%8B%88%EB%8B%A4;React%20%C2%B7%20Vue%20%C2%B7%20Spring%20Boot" alt="화면부터 서버까지 구현하는 웹 개발자" /></p>
 
 <a href="https://gwlee.tistory.com/"><img src="https://img.shields.io/badge/Tech%20Blog-4F8FE8?style=for-the-badge&logo=tistory&logoColor=white" alt="Tech Blog" /></a>
 
