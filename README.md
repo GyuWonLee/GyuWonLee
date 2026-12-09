@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6FA8F5,50:3F7FE0,100:2457B8&height=200&section=header&text=GyuWon&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Frontend%20Developer&descSize=18&descAlignY=57" width="100%" alt="GyuWon, Frontend Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6FA8F5,50:3F7FE0,100:2457B8&height=200&section=header&text=GyuWon&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Web%20Developer&descSize=18&descAlignY=57" width="100%" alt="GyuWon, Web Developer" />
 
-### React·Vue 기반 웹 프론트엔드 개발자입니다 👋
+### React·Vue와 Spring Boot로 웹 서비스를 만드는 개발자입니다 👋
 
-API 연동과 비동기 상태 처리, 실패 상황의 UI까지 구현하고 검증합니다.<br>
-필요할 때는 Spring Boot로 서버 쪽 문제도 직접 찾아 고칩니다.
+API 연동과 비동기 상태 처리부터 서버의 검증과 장애 대응까지,<br>
+요청이 실패했을 때의 화면과 데이터까지 구현하고 확인합니다.
 
 <a href="https://gwlee.tistory.com/"><img src="https://img.shields.io/badge/Tech%20Blog-4F8FE8?style=for-the-badge&logo=tistory&logoColor=white" alt="Tech Blog" /></a>
 
@@ -58,24 +58,6 @@ API 연동과 비동기 상태 처리, 실패 상황의 UI까지 구현하고 �
 - 홈, 탐색, 플레이어, 취향 리포트 화면을 모바일과 PC로 구현
 - 재생 구간을 빠르게 바꾸면 멈추던 문제를 이전 요청을 무시하도록 바꿔 해결
 
-### 🐾 [구해줘 멍즈](https://github.com/GyuWonLee/dog-emergency-care)
-반려견 보호자의 응급 대처와 병원 탐색을 돕는 서비스<br>
-<sub>2026.06 · 2인 팀 · Full Stack</sub>
-
-`Vue 3` `Spring Boot` `Spring Security` `MySQL`
-
-- 병원 지도, 인증, 사례 게시판, 반려견 기록을 화면부터 서버까지 구현
-- 로그아웃한 JWT가 계속 통하던 문제를 토큰 차단 목록으로 해결
-
-### 🩷 [가림](https://github.com/GyuWonLee/garim-image-blur)
-사진 속 개인정보를 확대하고 기울여 정밀하게 가리는 브라우저 이미지 블러 도구<br>
-<sub>2026.08 · 개인 프로젝트 · Frontend</sub>
-
-`React` `TypeScript` `Canvas API`
-
-- 영역 선택, 8방향 크기 조절, 회전, 실행 취소까지 갖춘 편집기를 Canvas로 구현
-- 회전된 영역은 포인터 좌표를 역회전해 판정하고, 이미지는 서버 없이 브라우저에서만 처리
-
 ### 🏫 [말랑교실](https://github.com/MallangClass/mallang-classroom)
 한 교실에서 두 학년을 가르치는 선생님을 위한 실시간 화상 수업 서비스<br>
 <sub>2026.07 - 2026.08 · 5인 팀 · Backend</sub>
@@ -93,6 +75,24 @@ API 연동과 비동기 상태 처리, 실패 상황의 UI까지 구현하고 �
 
 - 공고 수집과 저장, AI 구조화 실행, 응답 검증과 장애 재시도 구현
 - 공고 처리가 중간에 멈추던 원인을 찾아 고치고 73건을 재수집해 정상 처리 확인
+
+### 🐾 [구해줘 멍즈](https://github.com/GyuWonLee/dog-emergency-care)
+반려견 보호자의 응급 대처와 병원 탐색을 돕는 서비스<br>
+<sub>2026.06 · 2인 팀 · Full Stack</sub>
+
+`Vue 3` `Spring Boot` `Spring Security` `MySQL`
+
+- 병원 지도, 인증, 사례 게시판, 반려견 기록을 화면부터 서버까지 구현
+- 로그아웃한 JWT가 계속 통하던 문제를 토큰 차단 목록으로 해결
+
+### 🩷 [가림](https://github.com/GyuWonLee/garim-image-blur)
+사진 속 개인정보를 확대하고 기울여 정밀하게 가리는 브라우저 이미지 블러 도구<br>
+<sub>2026.08 · 개인 프로젝트 · Frontend</sub>
+
+`React` `TypeScript` `Canvas API`
+
+- 영역 선택, 8방향 크기 조절, 회전, 실행 취소까지 갖춘 편집기를 Canvas로 구현
+- 회전된 영역은 포인터 좌표를 역회전해 판정하고, 이미지는 서버 없이 브라우저에서만 처리
 
 ## 💼 Experience
 
