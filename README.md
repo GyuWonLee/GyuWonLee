@@ -18,15 +18,15 @@
   <tr>
     <td align="center" width="440">
       <br><b>🥇 SSAFY 특화 프로젝트 우수상</b><br>
-      <sub>2026 · 반 1등</sub><br><br>
+      2026 · 반 1등<br><br>
       <a href="https://github.com/osundosun/mupid"><b>🎵 뮤피드</b></a><br>
-      <sub>팀장 · PM · Frontend</sub><br><br>
+      팀장 · PM · Frontend<br><br>
     </td>
     <td align="center" width="440">
       <br><b>🥈 SSAFY 공통 프로젝트 우수상</b><br>
-      <sub>2026 · 반 2등</sub><br><br>
+      2026 · 반 2등<br><br>
       <a href="https://github.com/MallangClass/mallang-classroom"><b>🏫 말랑교실</b></a><br>
-      <sub>Backend</sub><br><br>
+      Backend<br><br>
     </td>
   </tr>
 </table>
@@ -59,8 +59,8 @@
 <td width="50%" valign="top">
 <br>
 <h3>🎵 <a href="https://github.com/osundosun/mupid">뮤피드</a></h3>
-좋아한 음악의 순간을 바탕으로 다음 곡을 추천하는 AI 음악 서비스<br><sub><b>🥇 특화 프로젝트 우수상</b></sub><br><br>
-<sub>📅 2026.08 – 2026.09 · 👥 5인 팀 · 🙋 팀장 · PM · Frontend</sub><br>
+좋아한 음악의 순간을 바탕으로 다음 곡을 추천하는 AI 음악 서비스<br><b>🥇 특화 프로젝트 우수상</b><br><br>
+📅 2026.08 – 2026.09 · 👥 5인 팀 · 🙋 팀장 · PM · Frontend<br>
 <code>React</code> <code>TypeScript</code> <code>Zustand</code> <code>TanStack Query</code>
 <ul><li><b>구현</b> 홈, 탐색, 플레이어, 취향 리포트 화면을 모바일과 PC 반응형으로 구현</li><li><b>해결</b> 재생 구간을 빠르게 바꾸면 플레이어가 멈추던 문제 → 이전 요청의 응답을 무시하도록 처리</li></ul>
 <br>
@@ -68,8 +68,8 @@
 <td width="50%" valign="top">
 <br>
 <h3>🏫 <a href="https://github.com/MallangClass/mallang-classroom">말랑교실</a></h3>
-한 교실에서 두 학년을 가르치는 선생님을 위한 실시간 화상 수업 서비스<br><sub><b>🥈 공통 프로젝트 우수상</b></sub><br><br>
-<sub>📅 2026.07 – 2026.08 · 👥 5인 팀 · 🙋 Backend (수업 세션 · 팀 편성)</sub><br>
+한 교실에서 두 학년을 가르치는 선생님을 위한 실시간 화상 수업 서비스<br><b>🥈 공통 프로젝트 우수상</b><br><br>
+📅 2026.07 – 2026.08 · 👥 5인 팀 · 🙋 Backend (수업 세션 · 팀 편성)<br>
 <code>Spring Boot</code> <code>LiveKit</code> <code>Redis</code> <code>STOMP</code>
 <ul><li><b>구현</b> 수업 입장 검증과 LiveKit 토큰 발급, 마이크·카메라 잠금(재입장해도 유지), 공유칠판 획 저장·삭제</li><li><b>해결</b> 일괄 잠금 중 일부가 실패하면 이미 잠긴 학생 화면이 갱신되지 않던 문제 → 성공한 학생만 모아 먼저 전달</li><li><b>해결</b> 잠금을 풀어도 장치가 켜지지 않던 문제 → 권한을 먼저 돌려준 뒤 음소거를 풀도록 순서 변경</li></ul>
 <br>
@@ -79,8 +79,8 @@
 <td width="50%" valign="top">
 <br>
 <h3>📑 <a href="https://github.com/GyuWonLee/sai42">사이42</a></h3>
-공공 입찰 공고를 AI로 분석해 기업의 지원 가능성을 검토하는 서비스<br><sub><b>🤝 포티투마루 기업 연계</b></sub><br><br>
-<sub>📅 2026.10 – 2026.11 · 👥 6인 팀 · 🙋 Backend</sub><br>
+공공 입찰 공고를 AI로 분석해 기업의 지원 가능성을 검토하는 서비스<br><b>🤝 포티투마루 기업 연계</b><br><br>
+📅 2026.10 – 2026.11 · 👥 6인 팀 · 🙋 Backend<br>
 <code>Spring Boot</code> <code>Spring Batch</code> <code>Quartz</code> <code>MySQL</code>
 <ul><li><b>구현</b> 공고 수집·저장, AI 구조화 실행, 응답 검증과 장애 재시도 구현</li><li><b>해결</b> 공고 처리가 중간에 멈추던 원인을 찾아 수정 → 73건을 재수집해 정상 처리 확인</li></ul>
 <br>
@@ -89,7 +89,7 @@
 <br>
 <h3>🐾 <a href="https://github.com/GyuWonLee/dog-emergency-care">구해줘 멍즈</a></h3>
 반려견 보호자의 응급 대처와 병원 탐색을 돕는 서비스<br><br>
-<sub>📅 2026.06 · 👥 2인 팀 · 🙋 Full Stack</sub><br>
+📅 2026.06 · 👥 2인 팀 · 🙋 Full Stack<br>
 <code>Vue 3</code> <code>Spring Boot</code> <code>Spring Security</code> <code>MySQL</code>
 <ul><li><b>구현</b> 병원 지도, 인증, 사례 게시판, 반려견 기록을 화면부터 서버까지 구현</li><li><b>해결</b> 로그아웃한 JWT가 계속 통하던 문제 → 토큰 차단 목록으로 무효화</li></ul>
 <br>
