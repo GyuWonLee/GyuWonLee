@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6FA8F5,50:3F7FE0,100:2457B8&height=200&section=header&text=GyuWon&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Web%20Developer&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="GyuWon, Web Developer" />
+<img src="./assets/banner.svg" width="100%" alt="GyuWon, Web Developer" />
 
 <h3>안녕하세요! 화면부터 서버까지 구현하는 웹 개발자입니다 👋</h3>
 
