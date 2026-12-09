@@ -17,15 +17,13 @@
 <table>
   <tr>
     <td align="center" width="440">
-      <br><h1>🥇</h1>
-      <b>SSAFY 특화 프로젝트 우수상</b><br>
+      <br><b>🥇 SSAFY 특화 프로젝트 우수상</b><br>
       <sub>2026 · 반 1등</sub><br><br>
       <a href="https://github.com/osundosun/mupid"><b>🎵 뮤피드</b></a><br>
       <sub>팀장 · PM · Frontend</sub><br><br>
     </td>
     <td align="center" width="440">
-      <br><h1>🥈</h1>
-      <b>SSAFY 공통 프로젝트 우수상</b><br>
+      <br><b>🥈 SSAFY 공통 프로젝트 우수상</b><br>
       <sub>2026 · 반 2등</sub><br><br>
       <a href="https://github.com/MallangClass/mallang-classroom"><b>🏫 말랑교실</b></a><br>
       <sub>Backend</sub><br><br>
